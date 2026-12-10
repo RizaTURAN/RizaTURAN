@@ -1,4 +1,6 @@
-### Hi, I'm Perikles 👋
+<p align="center">
+  <img src="./banner.svg" alt="Perikles — Founder of Solvendai, hotel operations software and AI automation, Athens, Greece" width="100%">
+</p>
 
 Founder of **Solvendai** — I build operations software and AI automation for small hospitality businesses, from Athens, Greece.
 
